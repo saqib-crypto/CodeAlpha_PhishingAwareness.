@@ -1,87 +1,68 @@
 # PhishGuard – Phishing Awareness Training Platform
 
+<https://symphonious-taffy-fc84a3.netlify.app>
+
+## 🌐 Live Website
+**Visit PhishGuard:** https://symphonious-taffy-fc84a3.netlify.app
+
 ## About the Project
+PhishGuard is an interactive cybersecurity awareness website developed as part of CodeAlpha Internship – Task 2: Phishing Awareness Training.
 
-PhishGuard is an interactive cybersecurity awareness website developed as part of **CodeAlpha Internship – Task 2: Phishing Awareness Training**.
-
-The main objective of this project is to educate users about phishing attacks, help them recognize suspicious emails and fake websites, understand social engineering techniques, and learn practical ways to stay safe online.
-
-## Objectives
-
-- Understand phishing attacks and how they work.
-- Identify suspicious emails and malicious website indicators.
-- Learn about common social engineering techniques.
-- Study real-world phishing incidents.
-- Understand cybersecurity best practices.
-- Test knowledge through an interactive assessment.
+Its objective is to educate users about phishing attacks, suspicious emails, fake websites and social engineering techniques.
 
 ## Features
-
-- **Phishing Awareness Lessons:** Introduction to phishing and common attack methods.
-- **Email Security:** Learn how to recognize suspicious emails.
-- **Fake Website Detection:** Understand how to identify suspicious websites.
-- **Social Engineering Awareness:** Learn about psychological manipulation techniques.
-- **Real-World Case Studies:** Explore documented phishing incidents.
-- **Safety Guidelines:** Practical tips for protecting personal information.
-- **Interactive Quiz:** Multiple-choice questions with instant feedback, explanations and final scoring.
-- **Responsive Design:** Dark-themed interface designed for desktop and mobile screens.
+- Introduction to phishing attacks
+- Phishing email detection
+- Fake website identification
+- Social engineering awareness
+- Real-world phishing case studies
+- Cybersecurity safety guidelines
+- Interactive quiz with instant feedback and scoring
+- Responsive dark-themed design
 
 ## Technologies Used
-
-- HTML5 – Website structure
-- CSS3 – Styling and responsive layout
-- JavaScript – Interactive lessons and quiz functionality
-- Visual Studio Code – Development environment
-- Live Server – Local testing
+- HTML5
+- CSS3
+- JavaScript
+- Visual Studio Code
+- Netlify
 
 ## Project Structure
 
 ```text
 CodeAlpha_PhishingAwareness/
-│
 ├── index.html
 ├── README.md
-│
-├── assets/
-│
 ├── css/
 │   └── style.css
-│
 └── js/
     ├── script.js
     ├── lessons.js
     └── quiz.js
 ```
 
-## How to Run the Project
-
-1. Download or clone this repository.
+## How to Run Locally
+1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
-3. Install the Live Server extension if it is not already installed.
+3. Install the Live Server extension.
 4. Open `index.html`.
-5. Right-click and select **Open with Live Server**.
-6. Explore the lessons and complete the interactive quiz.
+5. Right-click and select Open with Live Server.
 
 ## Learning Outcomes
-
-Through this project, I gained practical experience in:
-
 - Understanding phishing attacks and cybersecurity awareness.
-- Developing interactive websites using HTML, CSS and JavaScript.
+- Developing websites using HTML, CSS and JavaScript.
+- Creating interactive quizzes.
 - Organizing a multi-file web development project.
-- Creating interactive quizzes and handling user responses.
-- Communicating cybersecurity concepts in a beginner-friendly way.
+- Communicating cybersecurity concepts effectively.
 
 ## Disclaimer
+PhishGuard is an educational cybersecurity awareness project. It does not collect passwords, OTPs or sensitive user information.
 
-PhishGuard is an educational cybersecurity awareness project. Its examples are intended for learning and demonstration purposes only. It does not collect passwords, OTPs or other sensitive user information.
-
-## Internship
-
+## Internship Details
 **Organization:** CodeAlpha  
-**Project:** Task 2 – Phishing Awareness Training  
-**Project Name:** PhishGuard
+**Task:** Task 2 – Phishing Awareness Training  
+**Project:** PhishGuard
 
 ---
 
-Developed as an educational cybersecurity project.
+Developed as part of my cybersecurity learning journey.
