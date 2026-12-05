@@ -459,3 +459,11 @@ footer {
     color: #9aa9bd;
     margin-top: 12px;
 }
+
+/* ACTIVE NAVIGATION LINK */
+
+.nav-links a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 5px;
+}
